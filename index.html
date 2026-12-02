@@ -15,7 +15,7 @@
       --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     body { background-color: var(--bg); color: var(--text); font-family: var(--font); line-height: 1.6; }
     a { color: var(--accent); text-decoration: none; }
 
@@ -88,6 +88,11 @@
     th, td { border: 1px solid var(--border); padding: 0.45rem 0.6rem; text-align: left; }
     th { background: var(--surface); color: var(--text); font-weight: 600; }
     td { color: var(--text-muted); }
+
+    /* PDF Callout Boxes */
+    .pdf-callout { background: var(--bg); border: 1px dashed var(--border); border-radius: 6px; padding: 1.25rem; text-align: center; margin-top: 1.5rem; }
+    .pdf-callout + .pdf-callout { margin-top: 1rem; }
+    .pdf-callout p { font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0.8rem; }
 
     /* Tags */
     .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 1.5rem; }
@@ -181,10 +186,8 @@
       </div>
 
       <!-- Notebook PDF Button -->
-      <div style="background: var(--bg); border: 1px dashed var(--border); border-radius: 6px; padding: 1.25rem; text-align: center;">
-        <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0.8rem;">
-          📄 Complete testing logs, weight calculations, and full documentation are in the engineering notebook.
-        </p>
+      <div class="pdf-callout">
+        <p>📄 Complete testing logs, weight calculations, and full documentation are in the engineering notebook.</p>
         <a href="duckRescueNotebook.pdf" target="_blank" class="btn btn-secondary">
           Open Engineering Notebook (PDF) &rarr;
         </a>
@@ -200,26 +203,32 @@
 
     <!-- Project 2: Technical Drafting -->
     <article class="project-detail" id="drafting">
-      <h3>Technical Drafting &amp; Orthographic Design</h3>
+      <h3>Technical Drafting, Orthographic Design &amp; Dimensioning</h3>
       <div class="project-meta">New Trier High School Technology Education Department</div>
 
       <div class="project-body">
-        <p>Multi-view orthographic and isometric technical hand-sketches detailing structural and mechanical vehicle components, adhering to standard engineering title block and scaling formats.</p>
+        <p>Multi-view orthographic and isometric technical hand-sketches detailing structural and mechanical components, adhering to standard engineering title block and scaling formats, alongside precision ruler measurements of 3D-printed blocks and formal dimensioning exercises applying hidden lines, centerlines, and centermarks without over-dimensioning.</p>
       </div>
 
-      <div style="background: var(--bg); border: 1px dashed var(--border); border-radius: 6px; padding: 1.25rem; text-align: center; margin-top: 1.5rem;">
-        <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0.8rem;">
-          📐 Hand-sketched orthographic and isometric multi-view technical drawings.
-        </p>
+      <div class="pdf-callout">
+        <p>📐 Hand-sketched orthographic and isometric multi-view technical drawings.</p>
         <a href="0697_001.pdf" target="_blank" class="btn btn-secondary">
           Open Technical Drawing (PDF) &rarr;
+        </a>
+      </div>
+
+      <div class="pdf-callout">
+        <p>📏 Precision ruler measurement and multi-view dimensioning exercises (Blocks 1 &amp; 2) with hidden lines, centerlines, and centermarks.</p>
+        <a href="dimensioning-practice.pdf" target="_blank" class="btn btn-secondary">
+          Open Dimensioning Practice (PDF) &rarr;
         </a>
       </div>
 
       <div class="tags">
         <span class="tag">Technical Drawing</span>
         <span class="tag">Orthographic Projection</span>
-        <span class="tag">Isometric Views</span>
+        <span class="tag">Precision Dimensioning</span>
+        <span class="tag">Hidden &amp; Center Lines</span>
         <span class="tag">Drafting Standards</span>
       </div>
     </article>
@@ -284,10 +293,8 @@
         </div>
       </div>
 
-      <div style="background: var(--bg); border: 1px dashed var(--border); border-radius: 6px; padding: 1.25rem; text-align: center; margin-top: 1.5rem;">
-        <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0.8rem;">
-          ⚙️ View the full gearbox drawing package (exploded assembly + dimensioned part sheets).
-        </p>
+      <div class="pdf-callout">
+        <p>⚙️ View the full gearbox drawing package (exploded assembly + dimensioned part sheets).</p>
         <!-- Update href below to match your hosted drawing set filename -->
         <a href="gearbox-drawings.pdf" target="_blank" class="btn btn-secondary">
           Open Full Gearbox Drawing Set (PDF) &rarr;
@@ -475,10 +482,8 @@
       </div>
 
       <!-- Worksheet PDF Button -->
-      <div style="background: var(--bg); border: 1px dashed var(--border); border-radius: 6px; padding: 1.25rem; text-align: center;">
-        <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 0.8rem;">
-          📋 View the marble run design journal worksheet with sketches, trial logs, and reflection notes.
-        </p>
+      <div class="pdf-callout">
+        <p>📋 View the marble run design journal worksheet with sketches, trial logs, and reflection notes.</p>
         <a href="MarbleRunWorksheet.pdf" target="_blank" class="btn btn-secondary">
           Open Marble Run Worksheet (PDF) &rarr;
         </a>
